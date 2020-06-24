@@ -5,7 +5,7 @@ GGM-Hospital-APP-Gr6
 ***
 
 ## ESPINA DE PESCADO
-
+![](https://github.com/claumarpal/GGM-Hospital-APP-Gr6/blob/master/c.jpg?raw=true)
 ***
 
 ## DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
