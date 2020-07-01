@@ -30,10 +30,6 @@ Personas interesados en el sistema:
 Entidades:
 * Jaime Isaza Cadavid.
 * IEGAMAR.
-### Casos de uso
-![](https://github.com/claumarpal/GGM-Hospital-APP-Gr6/blob/master/Diapositiva4.JPG?raw=true)
-![](https://github.com/claumarpal/GGM-Hospital-APP-Gr6/blob/master/Diapositiva5.JPG?raw=true)
-![](https://github.com/claumarpal/GGM-Hospital-APP-Gr6/blob/master/Diapositiva7.JPG?raw=true)
 ***
 
 ## VISIÓN DEL PRODUCTO
