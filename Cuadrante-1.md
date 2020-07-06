@@ -1,9 +1,9 @@
 GGM-Hospital-APP-Gr6 
 
 # HOSPITAL APP
-Yerson Estiven Gaviria Arredondo
-Claudia Martinez Palacio
-Tamar Andrea Rodriguez Peña
+### * Yerson Estiven Gaviria Arredondo
+### * Claudia Martinez Palacio
+### * Tamar Andrea Rodriguez Peña
 ***
 
 ## ESPINA DE PESCADO
