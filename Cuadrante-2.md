@@ -4,10 +4,7 @@
 ### * Tamar Andrea Rodriguez Peña
 ***
 ## PROTOTIPO DE BAJA FIDELIDAD O SUCIO
-![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/Diapositiva1.JPG?raw=true)
-![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/Diapositiva2.JPG?raw=true)
-![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/Diapositiva3.JPG?raw=true)
-![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/Diapositiva4.JPG?raw=true)
+
 ![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/Diapositiva6.JPG?raw=true)
 ***
 ## MAPA DE HISTORIA DE USUARIO
