@@ -25,3 +25,7 @@
 ***
 ## CUADRO DE OBJETOS CON METODOLOGÍA OOUX
 ![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/CTA.png?raw=true)
+
+***
+## FLUJO DE TAREAS
+![](https://github.com/ClaudiaMartinezP/Equipo6_GGM_PPI2020/blob/master/Claudia%20Martinez%20-%20Taller%20flujo%20de%20tareas.jpg?raw=true)
